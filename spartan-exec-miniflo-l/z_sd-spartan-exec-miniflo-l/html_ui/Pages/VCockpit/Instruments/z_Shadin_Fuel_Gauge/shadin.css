@@ -1,0 +1,62 @@
+body{
+    background-color: black;
+}
+
+button{
+    font-size: 50px;
+}
+
+@font-face {
+    font-family: 'D7MMI';
+    src: url('./Fonts/DSEG7ModernMini-Italic.ttf') format('truetype');
+}
+
+#Mainframe {
+    font-family: 'D7MMI';
+}
+
+#Shading{
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+#Shading>div{
+    width: 800px;
+    position: relative;
+}
+#Shading>div>#MultidigitBG{
+    color: rgba(255, 0, 0, 0.15);
+    font-size: 62px;
+    text-align: right;
+    position: absolute;
+    transform: translate(10px, 15px);
+}
+#Shading>div>#Multidigit2BG{
+    color: rgba(255, 0, 0, 0.15);
+    font-size: 62px;
+    text-align: right;
+    position: absolute;
+    transform: translate(60px, 15px);
+}
+#Shading>div>#Multidigit,#Multidigit2{
+    color: rgb(255, 0, 0);
+    font-size: 62px;
+    text-align: right;
+    text-shadow: rgba(255,0,0,0.9) 0px 0px 7px;
+}
+#Multidigit{
+    transform: translate(-10px, 15px);
+}
+#Multidigit2{
+    transform: translate(40px, 15px);
+}
+
+.blink {
+    animation: blink 1s steps(1, end) infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
