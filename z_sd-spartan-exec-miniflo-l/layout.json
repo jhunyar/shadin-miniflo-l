@@ -1,0 +1,54 @@
+{
+  "content": [
+    {
+      "path": "readme.txt",
+      "size": 2370,
+      "date": 133910423894200096
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/z_Shadin_Fuel_Gauge/shadin.css",
+      "size": 1128,
+      "date": 133910336143856464
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/z_Shadin_Fuel_Gauge/shadin.html",
+      "size": 672,
+      "date": 133913739125896198
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/z_Shadin_Fuel_Gauge/shadin.js",
+      "size": 15895,
+      "date": 133910460387806889
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/z_Shadin_Fuel_Gauge/Fonts/DSEG-LICENSE.txt",
+      "size": 4487,
+      "date": 133910234418750728
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/z_Shadin_Fuel_Gauge/Fonts/DSEG7ModernMini-Italic.ttf",
+      "size": 22228,
+      "date": 133910234517252716
+    },
+    {
+      "path": "SimObjects/Airplanes/inibuilds-aircraft-spartan/attachments/inibuilds/Function_Interior_SpartanHybrid/panel/panel.cfg",
+      "size": 1234,
+      "date": 133913725346343592
+    },
+    {
+      "path": "SimObjects/Airplanes/inibuilds-aircraft-spartan/attachments/inibuilds/Function_Interior_SpartanModern/panel/panel.cfg",
+      "size": 1234,
+      "date": 133913725447620168
+    },
+    {
+      "path": "SimObjects/Airplanes/inibuilds-aircraft-spartan/attachments/inibuilds/Part_Interior_Cabin_Modexe/panel/panel.cfg",
+      "size": 1234,
+      "date": 133913725588967019
+    },
+    {
+      "path": "SimObjects/Airplanes/inibuilds-aircraft-spartan/attachments/inibuilds/Part_Interior_Cabin_UncomWithPrim/panel/panel.cfg",
+      "size": 1155,
+      "date": 133913725672349665
+    }
+  ]
+}
