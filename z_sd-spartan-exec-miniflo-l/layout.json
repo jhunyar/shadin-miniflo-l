@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/Shadin_Fuel_Gauge/shadin.css",
+      "size": 1128,
+      "date": 133910336143856464
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/Shadin_Fuel_Gauge/shadin.html",
+      "size": 670,
+      "date": 134424620823533094
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/Shadin_Fuel_Gauge/shadin.js",
+      "size": 16577,
+      "date": 133914665687418031
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/Shadin_Fuel_Gauge/Fonts/DSEG-LICENSE.txt",
+      "size": 4487,
+      "date": 133910234418750728
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/Shadin_Fuel_Gauge/Fonts/DSEG7ModernMini-Italic.ttf",
+      "size": 22228,
+      "date": 133910234517252716
+    }
+  ]
+}
